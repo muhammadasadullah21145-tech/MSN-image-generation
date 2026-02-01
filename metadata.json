@@ -1,0 +1,7 @@
+{
+  "name": "Copy of MSN App - Multi-Style Nano Imaging",
+  "description": "A world-class image generation and editing platform powered by Gemini 2.5 Flash Image (Nano Banana). Create stunning visuals with cutting-edge AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
